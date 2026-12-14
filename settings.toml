@@ -202,11 +202,11 @@ photos = [
 # ============================================================
 
 [colors]
-accent = ""       # e.g. "#c9401a"  (find codes at htmlcolorcodes.com)
-background = ""   # e.g. "#fffdf5"
-text = ""         # e.g. "#222222"
+accent = "#2f6fb5"     # e.g. "#c9401a"  (find codes at htmlcolorcodes.com)
+background = "#eef5fc"   # e.g. "#fffdf5"
+text = "#1d3557"       # e.g. "#222222"
 
 [fonts]
 # Any font from fonts.google.com — just write its name.
-heading = ""      # e.g. "Playfair Display"
-body = ""         # e.g. "Lora"
+heading = "DM Serif Display"      # e.g. "Playfair Display"
+body = "DM Sans"       # e.g. "Lora"
