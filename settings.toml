@@ -15,10 +15,10 @@
 
 # ── Who you are ─────────────────────────────────────────────
 
-name = "Juan Pérez"                # ← Required. Everything else is optional.
+name = "Paula Cristobal Madina"                # ← Required. Everything else is optional.
 
 # A short phrase describing you. Shows up big at the top of most templates.
-tagline = "Multimedia journalist telling the East Bay's stories"
+tagline = "Basque food journalist and community organizer working across food, farming, arts and ecology."
 
 location = "Berkeley, California"
 
@@ -30,7 +30,7 @@ location = "Berkeley, California"
 # Fill them in if they apply to you. If not, leave them empty.
 
 job_title = "Multimedia Journalist"     # Your role, like "Reporter" or "Photojournalist"
-employer = "Richmond Confidential"      # Where you work, intern, or freelance most
+employer = "Slowfood East Bay"      # Where you work, intern, or freelance most
 
 # ── The look of your site ───────────────────────────────────
 #
@@ -44,19 +44,18 @@ employer = "Richmond Confidential"      # Where you work, intern, or freelance m
 #   "signal"     – huge bold headline, then a bright yellow band
 #   "harbor"     – deep teal with a portrait sidebar and serif type
 
-template = "newsprint"
+template = "bloom"
 
 # ── How people reach you ────────────────────────────────────
 
-email = "juan.perez@example.com"
+email = "pcristobal@berkeley.edu"
 phone = ""                          # e.g. "(510) 555-0123" — or leave empty
 
 # Paste any social media links here, one per line between the brackets.
 # The right icon appears automatically.
 socials = [
-  "https://www.instagram.com/example",
-  "https://www.linkedin.com/in/example",
-  "https://bsky.app/profile/example.bsky.social",
+  "https://www.instagram.com/paula.cristobal/?hl=en",
+  "https://www.linkedin.com/in/paula-cristobal-madina-429a27212/",
 ]
 
 # ── Photos and files ────────────────────────────────────────
@@ -64,9 +63,9 @@ socials = [
 # Upload files to the "media" folder on GitHub, then write the
 # file's name here.
 
-banner_photo = "media/banner.jpg"   # A portrait or banner photo of you
-resume = "media/resume.pdf"         # A PDF of your resume (adds a Resume button)
-favicon = ""                        # Tiny browser-tab icon. Empty = made for you
+banner_photo = "media/potraito.jpg"   # A portrait or banner photo of you
+resume = "media/resumepaula.pdf"         # A PDF of your resume (adds a Resume button)
+favicon = "deerillustration.png"                        # Tiny browser-tab icon. Empty = made for you
 
 # ── About you ───────────────────────────────────────────────
 #
@@ -74,19 +73,23 @@ favicon = ""                        # Tiny browser-tab icon. Empty = made for yo
 # A blank line starts a new paragraph.
 
 bio = """
-I'm a journalism student at UC Berkeley with a focus on multimedia
-storytelling. I grew up in Fresno, where the kitchen radio was
-always tuned to the news. I've been hooked ever since.
+Paula Cristobal writes about food from the ground up. She's a Basque food journalist trained in agroecology,
+so her stories start long before the plate: with who farmed it, who fished it, and what that work does for 
+the land and the people around it. She has interned at Civil Eats and writes the Slow Food East Bay newsletter.
 
-My reporting covers housing, transportation and food access in the East
-Bay. I write for Richmond Confidential and spent last summer as a
-reporting intern with the SF Chronicle, where I learned that the best
-stories usually start at a bus stop, a taquería or a city council
-meeting that runs past midnight.
+She also builds community around sustainable food, creating spaces where lasting connections take shape. 
+A recent purple sea urchin event in Berkeley brought urchin ranchers, salt makers, seaweed guides, chefs, 
+artists and filmmakers together with 150 guests around participatory ocean restoration. It brought the ocean
+closer to city dwellers who discovered how eating urchin can help kelp forests recover.
 
-When I'm not reporting, you'll find me photographing high school
-soccer, digging through city budget PDFs, or hunting down the Bay
-Area's best al pastor.
+Her master's project is a multimedia series about Northern California farmers, ranchers
+and fishermen adapting to a shifting environment. Some are changing how they work. 
+Others are betting on the foods of the region's future, like agave and sea urchins. 
+The Table of the Future brings the project off the screen: guests share dinner with 
+some of these producers, talk with them, and watch short films from the series. 
+It asks what we'll eat as the climate changes, and it puts the people 
+working out the answer at the table.
+
 """
 
 # Optional extra line at the bottom of every page.
@@ -111,40 +114,49 @@ footer = ""
 # ── Published stories: give them a url and they link out ────
 
 [[work]]
-title = "City Council approves protected bike lanes for Telegraph Avenue"
-description = "After a decade of debate and three hours of public comment, Berkeley's City Council voted 7–2 to build protected bike lanes along one of the city's busiest corridors."
-url = "https://example.com/your-story-link-goes-here"
-image = "media/work/bike-lanes.jpg"
-date = "March 2026"
+title = "A California Shepherd Teaches Kinship With Land and Animals"
+description = "Through lessons in animal husbandry, Johnny O’Mara reconnects people to the sources of their sustenance."
+url = "https://civileats.com/2026/07/01/a-california-shepherd-teaches-kinship-with-land-and-animals/"
+image = "media/work/johnnygoat.jpg"
+date = "July 2026"
 category = "Journalism"
-outlet = "Berkeleyside"
+outlet = "Civil Eats"
 
 [[work]]
-title = "The wells are running dry: a Central Valley town confronts its future"
-description = "In Teviston, families have watched their taps sputter for years. Now a state grant promises relief — but the water table keeps falling faster than the money arrives."
-url = "https://example.com/your-story-link-goes-here"
-image = "media/work/drought.jpg"
-date = "January 2026"
+title = "How Urban Farming in America Has Grown"
+description = "Farms within cities and towns have always been a key source of food security in the United States. How will they evolve?"
+url = "https://civileats.com/2026/09/01/how-urban-farming-in-america-has-grown/"
+image = "media/work/urbanfarm.jpg"
+date = "September 2026"
 category = "Journalism"
-outlet = "The San Francisco Chronicle"
+outlet = "Civil Eats"
 
 [[work]]
-title = "As grocery prices climb, more Cal students turn to the campus food pantry"
-description = "Visits to the UC Berkeley Food Pantry have doubled in two years. Students, staff and volunteers describe the quiet logistics of keeping shelves stocked."
-url = "https://example.com/your-story-link-goes-here"
-image = "media/work/food-bank.jpg"
-date = "November 2025"
+title = "Foragers of the Bay"
+description = "Documentary photo essay produced under Professor Ken Light at UC Berkeley."
+url = "https://journalism.berkeley.edu/wp-content/uploads/2026/09/realeyes-magazine-spring-2026-compressed.pdf"
+image = "media/work/realeyes.jpg"
+date = "May 2026"
+category = "Photo journalism"
+outlet = "REALEYES"
+
+[[work]]
+title = "Food group raising money to start a food hub, getting fresh produce to more corner stores and schools"
+description = "Saba Grocers Initiative plans to launch a community-owned  food hub by March to distribute fresh local and affordable food to 50 corner stores, schools, hospitals, and food banks across Alameda County. But to fully realize its vision, Saba is asking the community to help raise $1.5 million."
+url = "https://oaklandnorth.net/2025/10/29/food-group-raising-money-to-start-a-food-hub-getting-fresh-produce-to-more-corner-stores-and-schools/"
+image = "media/work/saba.jpg"
+date = "October 2025"
 category = "Journalism"
-outlet = "The Daily Californian"
+outlet = "Oakalnd North"
 
 # This one has no image on purpose — the site still handles it gracefully.
 [[work]]
 title = "Opinion: Student journalism deserves a seat at the press table"
-description = "Student reporters cover city hall when no one else shows up. It's time public agencies treated them like the working press they are."
-url = "https://example.com/your-story-link-goes-here"
+description = "Activist Robin Greenfield shares how (and why) he spent the past year living off the land."
+url = "https://civileats.com/2026/06/08/civil-eats-included-in-the-best-american-food-and-travel-writing-2026/"
 date = "October 2025"
 category = "Journalism"
-outlet = "Richmond Confidential"
+outlet = "Civil Eats"
 
 # ── A photo essay stored right here on your site ────────────
 #
@@ -152,16 +164,20 @@ outlet = "Richmond Confidential"
 # slideshow. Write captions after the | symbol (optional).
 
 [[work]]
-title = "Saturday at the farmers market"
-description = "Scenes from a morning at the downtown farmers market, where vendors set up before sunrise and regulars arrive with the same canvas bags every week."
+title = "Purples"
+description = "This work follows the spiky purple sea urchins and how they're changing the ecosystems they inhabit."
 date = "February 2026"
-category = "Photojournalism"
+category = "Journalism",
 photos = [
-  "media/farmers-market/01-market-opening.jpg | Produce stands catch the first light as the market opens at 8 a.m.",
-  "media/farmers-market/02-vendor.jpg | Vendors greet the day's first customers — many by name.",
-  "media/farmers-market/03-vegetables.jpg | Winter vegetables, picked the afternoon before, fill the tables by dawn.",
-  "media/farmers-market/04-flowers.jpg | Flower buckets wait for the mid-morning rush.",
-  "media/farmers-market/05-fruit.jpg | By noon, the best of the citrus is already gone.",
+  "media/IMG_9563.JPG.jpg | Purple sea urchin harvested in Caspar Cove, Mendocino.",
+  "media/IMG_9602.JPG.jpg | Bag full of urchins, harvested by free diving.",
+  "media/IMG_9556.JPG | Urchin cracked open",
+  "media/IMG_9542.JPG | Divers returning to shore.",
+  "media/IMG_7648.JPG | Red urchin.",
+  "media/IMG_9605.JPG.jpg | Urchin on land.",
+  "media/IMG_7648.JPG | Red urchin.",
+   "media/IMG_7644.JPG | Empty table after urchins have been shucked.",
+  
 ]
 
 # ── An audio story stored on your site ──────────────────────
@@ -169,25 +185,12 @@ photos = [
 # Point "audio" at an mp3 file in your media folder. The photo
 # is optional. Clicking the work opens an audio player.
 
-[[work]]
-title = "One small step: the sound that stopped the world"
-description = "An audio postcard revisiting the most famous sentence ever spoken off-planet, and what it sounded like in living rooms in 1969."
-audio = "media/audio/one-small-step.mp3"
-image = "media/work/apollo.jpg"
-date = "December 2025"
-category = "Multimedia"
 
 # ── A video hosted on YouTube or Vimeo ──────────────────────
 #
 # Upload your video to YouTube or Vimeo, then paste its link
 # here. Clicking the work plays it in a pop-up.
 
-[[work]]
-title = "Video explainer: why we're going back to the Moon"
-description = "A short explainer on NASA's Artemis program, produced for my multimedia reporting class."
-video = "https://www.youtube.com/watch?v=vl6jn-DdafM"
-date = "September 2025"
-category = "Multimedia"
 
 
 # ============================================================
