@@ -126,7 +126,7 @@ outlet = "Civil Eats"
 title = "How Urban Farming in America Has Grown"
 description = "Farms within cities and towns have always been a key source of food security in the United States. How will they evolve?"
 url = "https://civileats.com/2026/09/01/how-urban-farming-in-america-has-grown/"
-image = "media/work/farmo.jpg"
+image = "media/work/farmo.png"
 date = "September 2026"
 category = "Journalism"
 outlet = "Civil Eats"
@@ -135,7 +135,7 @@ outlet = "Civil Eats"
 title = "Foragers of the Bay"
 description = "Documentary photo essay produced under Professor Ken Light at UC Berkeley."
 url = "https://journalism.berkeley.edu/wp-content/uploads/2026/09/realeyes-magazine-spring-2026-compressed.pdf"
-image = "media/work/IMG_9404.JPG.jpg"
+image = "media/work/IMG_9404.JPG"
 date = "May 2026"
 category = "Photo journalism"
 outlet = "REALEYES"
@@ -144,7 +144,7 @@ outlet = "REALEYES"
 title = "Food group raising money to start a food hub, getting fresh produce to more corner stores and schools"
 description = "Saba Grocers Initiative plans to launch a community-owned  food hub by March to distribute fresh local and affordable food to 50 corner stores, schools, hospitals, and food banks across Alameda County. But to fully realize its vision, Saba is asking the community to help raise $1.5 million."
 url = "https://oaklandnorth.net/2025/10/29/food-group-raising-money-to-start-a-food-hub-getting-fresh-produce-to-more-corner-stores-and-schools/"
-image = "media/work/pintures.jpg"
+image = "media/work/pitures.jpg"
 date = "October 2025"
 category = "Journalism"
 outlet = "Oakland North"
@@ -154,7 +154,7 @@ outlet = "Oakland North"
 title = "Foraging for ‘Deep Exploration’"
 description = "Activist Robin Greenfield shares how (and why) he spent the past year living off the land."
 url = "https://civileats.com/2026/06/08/civil-eats-included-in-the-best-american-food-and-travel-writing-2026/"
-image = "media/work/saba.jpg"
+image = "media/work/robo.jpg"
 date = "October 2025"
 category = "Journalism"
 outlet = "Civil Eats"
@@ -170,12 +170,12 @@ description = "This work follows the spiky purple sea urchins and how they're ch
 date = "February 2026"
 category = "Journalism"
 photos = [
-  "IMG_9563.JPG.jpg | Purple sea urchin harvested in Caspar Cove, Mendocino.",
-  "IMG_9602.JPG.jpg | Bag full of urchins, harvested by free diving.",
+  "IMG_9563.JPG | Purple sea urchin harvested in Caspar Cove, Mendocino.",
+  "IMG_9602.JPG | Bag full of urchins, harvested by free diving.",
   "IMG_9556.JPG | Urchin cracked open",
   "IMG_9542.JPG | Divers returning to shore.",
-  "IMG_7648.JPG | Red urchin.",
-  "mIMG_9605.JPG.jpg | Urchin on land.",
+  "IMG_7648.jpg | Red urchin.",
+  "IMG_9605.JPG | Urchin on land.",
   "IMG_7644.JPG | Empty table after urchins have been shucked.",
   
 ]
@@ -202,11 +202,11 @@ photos = [
 # ============================================================
 
 [colors]
-accent = "#2f6fb5"     # e.g. "#c9401a"  (find codes at htmlcolorcodes.com)
-background = "#eef5fc"   # e.g. "#fffdf5"
-text = "#1d3557"       # e.g. "#222222"
+accent = "#2e4a5a"     # e.g. "#c9401a"  (find codes at htmlcolorcodes.com)
+background = "#f7f6f2"   # e.g. "#fffdf5"
+text = "#1c1c1c"       # e.g. "#222222"
 
 [fonts]
 # Any font from fonts.google.com — just write its name.
-heading = "DM Serif Display"      # e.g. "Playfair Display"
-body = "DM Sans"       # e.g. "Lora"
+heading = "IBM Plex Mono"      # e.g. "Playfair Display"
+body = "IBM Plex Sans"       # e.g. "Lora"
