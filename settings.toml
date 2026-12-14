@@ -154,6 +154,7 @@ outlet = "Oakland North"
 title = "Foraging for ‘Deep Exploration’"
 description = "Activist Robin Greenfield shares how (and why) he spent the past year living off the land."
 url = "https://civileats.com/2026/06/08/civil-eats-included-in-the-best-american-food-and-travel-writing-2026/"
+image = "media/work/saba.jpg"
 date = "October 2025"
 category = "Journalism"
 outlet = "Civil Eats"
@@ -175,7 +176,7 @@ photos = [
   "media/IMG_9542.JPG | Divers returning to shore.",
   "media/IMG_7648.JPG | Red urchin.",
   "media/IMG_9605.JPG.jpg | Urchin on land.",
-   "media/IMG_7644.JPG | Empty table after urchins have been shucked.",
+  "media/IMG_7644.JPG | Empty table after urchins have been shucked.",
   
 ]
 
