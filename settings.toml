@@ -147,7 +147,7 @@ url = "https://oaklandnorth.net/2025/10/29/food-group-raising-money-to-start-a-f
 image = "media/work/saba.jpg"
 date = "October 2025"
 category = "Journalism"
-outlet = "Oakalnd North"
+outlet = "Oakland North"
 
 # This one has no image on purpose — the site still handles it gracefully.
 [[work]]
@@ -167,7 +167,7 @@ outlet = "Civil Eats"
 title = "Purples"
 description = "This work follows the spiky purple sea urchins and how they're changing the ecosystems they inhabit."
 date = "February 2026"
-category = "Journalism",
+category = "Journalism"
 photos = [
   "media/IMG_9563.JPG.jpg | Purple sea urchin harvested in Caspar Cove, Mendocino.",
   "media/IMG_9602.JPG.jpg | Bag full of urchins, harvested by free diving.",
@@ -175,7 +175,6 @@ photos = [
   "media/IMG_9542.JPG | Divers returning to shore.",
   "media/IMG_7648.JPG | Red urchin.",
   "media/IMG_9605.JPG.jpg | Urchin on land.",
-  "media/IMG_7648.JPG | Red urchin.",
    "media/IMG_7644.JPG | Empty table after urchins have been shucked.",
   
 ]
