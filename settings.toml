@@ -113,14 +113,13 @@ footer = ""
 # ── Events I've hosted ──────────────────────────────────────
 
 [[work]]
-title = "Purple  Urchin Fest "
+title = "Purple Urchin Fest"
 description = "A participatory ocean-restoration event in Berkeley bringing urchin ranchers, salt makers, seaweed guides, chefs, artists and filmmakers together with 150 guests, and showing city dwellers how eating urchin can help kelp forests recover."
 url = "https://events.humanitix.com/purple-urchin-fest"
 date = "October 2026"
 category = "Events"
 photos = [
-  "media/IMG_9918.JPG
-",
+  "media/IMG_9918.JPG | Purple Urchin Fest.",
 ]
 
 [[work]]
