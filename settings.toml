@@ -77,10 +77,10 @@ Paula Cristobal writes about food from the ground up. She's a Basque food journa
 so her stories start long before the plate: with who farmed it, who fished it, and what that work does for 
 the land and the people around it. She has interned at Civil Eats and writes the Slow Food East Bay newsletter.
 
-She also builds community around sustainable food, creating spaces where lasting connections take shape. 
+She also organizes events and builds community around sustainable food, creating spaces where lasting connections take shape. 
 A recent purple sea urchin event in Berkeley brought urchin ranchers, salt makers, seaweed guides, chefs, 
-artists and filmmakers together with 150 guests around participatory ocean restoration. It brought the ocean
-closer to city dwellers who discovered how eating urchin can help kelp forests recover.
+artists and filmmakers together around participatory ocean restoration. It brought the ocean
+closer to city folks who discovered how eating urchin can help kelp forests recover.
 
 Her master's project is a multimedia series about Northern California farmers, ranchers
 and fishermen adapting to a shifting environment. Some are changing how they work. 
@@ -114,12 +114,12 @@ footer = ""
 
 [[work]]
 title = "Purple Urchin Fest"
-description = "A participatory ocean-restoration event in Berkeley bringing urchin ranchers, salt makers, seaweed guides, chefs, artists and filmmakers together with 150 guests, and showing city dwellers how eating urchin can help kelp forests recover."
+description = "An immersive day dedicated to  ocean-restoration that brought urchins and kelp forests to Berkeley, through films, artisans and food."
 url = "https://events.humanitix.com/purple-urchin-fest"
 date = "October 2026"
 category = "Events"
 photos = [
-  "media/IMG_9918.JPG | Purple Urchin Fest.",
+  "media/zaiio.JPG | Purple Urchin Fest.",
 ]
 
 [[work]]
