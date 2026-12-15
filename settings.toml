@@ -110,6 +110,29 @@ footer = ""
 #  search engines which publication ran the piece, which helps
 #  connect your name to your byline elsewhere on the web.
 # ============================================================
+# ── Events I've hosted ──────────────────────────────────────
+
+[[work]]
+title = "Purple  Urchin Fest "
+description = "A participatory ocean-restoration event in Berkeley bringing urchin ranchers, salt makers, seaweed guides, chefs, artists and filmmakers together with 150 guests, and showing city dwellers how eating urchin can help kelp forests recover."
+url = "https://events.humanitix.com/purple-urchin-fest"
+date = "October 2026"
+category = "Events"
+photos = [
+  "media/IMG_9918.JPG
+",
+]
+
+[[work]]
+title = "The Table of the Future"
+description = "A dinner that takes my master's project off the screen: guests share a meal with Northern California farmers, ranchers and fishermen adapting to a changing climate, talk with them, and watch short films from the series."
+url = "https://events.humanitix.com/table-of-the-future?h=NMPbBRCdRD92wz7P0Z8gA9rWeb1kka2idZSjeBkOco4&t=1794593025864"
+date = "December 2026"
+category = "Events"
+photos = [
+  "media/IMG_2523 (1).jpg | Field guide and menu from Table of the Future event.",
+
+]
 
 # ── Published stories: give them a url and they link out ────
 
@@ -168,7 +191,7 @@ outlet = "Civil Eats"
 title = "Purples"
 description = "This work follows the spiky purple sea urchins and how they're changing the ecosystems they inhabit."
 date = "February 2026"
-category = "Journalism"
+category = "Photo journalism"
 photos = [
   "IMG_9563.JPG | Purple sea urchin harvested in Caspar Cove, Mendocino.",
   "IMG_9602.JPG | Bag full of urchins, harvested by free diving.",
