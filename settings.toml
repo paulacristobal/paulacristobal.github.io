@@ -131,6 +131,14 @@ photos = [
 ]
 
 # ── Published stories: give them a url and they link out ────
+[[work]]
+title = "Slowfood East Bay Newsletter"
+description = "Monthly newsletter covering updates and upcoming events on te East Bay's food scene."
+url = "https://www.slowfoodeastbay.com/news"
+image = "media/work/EAST+BAYLogoStacked"
+category = "Journalism"
+outlet = "Slowfood East Bay"
+
 
 [[work]]
 title = "A California Shepherd Teaches Kinship With Land and Animals"
